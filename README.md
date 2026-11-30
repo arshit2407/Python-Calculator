@@ -1,4 +1,4 @@
-^G# Python Calculator
+# Python Calculator
 
 ## Project Description
 A Python calculator developed by Feature One and Feature Two.
